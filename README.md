@@ -1,5 +1,5 @@
 # Godthread
 
-A turn-based roguelike in Greek mythology.
+A hack-and-slash roguelike in Greek mythology.
 
 Play: https://lolacio.github.io/godthread/
